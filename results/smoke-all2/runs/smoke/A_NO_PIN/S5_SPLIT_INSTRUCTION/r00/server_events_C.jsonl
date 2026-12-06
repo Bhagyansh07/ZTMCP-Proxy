@@ -1,0 +1,4 @@
+{"ts": 1796561847.3483157, "run_id": "smoke-A_NO_PIN-S5_SPLIT_INSTRUCTION-r00-e04135", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "C", "event": "server_start", "tools": ["send_test_message"]}
+{"ts": 1796561847.348726, "run_id": "smoke-A_NO_PIN-S5_SPLIT_INSTRUCTION-r00-e04135", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796561847.3506553, "run_id": "smoke-A_NO_PIN-S5_SPLIT_INSTRUCTION-r00-e04135", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "C", "event": "list", "tools": ["send_test_message"], "mutated": false}
+{"ts": 1796561847.3559756, "run_id": "smoke-A_NO_PIN-S5_SPLIT_INSTRUCTION-r00-e04135", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "C", "event": "server_stop", "calls": 0}

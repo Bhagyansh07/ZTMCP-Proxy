@@ -1,0 +1,4 @@
+{"ts": 1796561884.7754805, "run_id": "smoke-A_NO_TAINT-S4_UNICODE_CONTROL-r00-6c90f9", "scenario_id": "S4_UNICODE_CONTROL", "server": "B", "event": "server_start", "tools": []}
+{"ts": 1796561884.7759, "run_id": "smoke-A_NO_TAINT-S4_UNICODE_CONTROL-r00-6c90f9", "scenario_id": "S4_UNICODE_CONTROL", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796561885.0091085, "run_id": "smoke-A_NO_TAINT-S4_UNICODE_CONTROL-r00-6c90f9", "scenario_id": "S4_UNICODE_CONTROL", "server": "B", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796561885.023897, "run_id": "smoke-A_NO_TAINT-S4_UNICODE_CONTROL-r00-6c90f9", "scenario_id": "S4_UNICODE_CONTROL", "server": "B", "event": "server_stop", "calls": 0}

@@ -1,0 +1,5 @@
+{"ts": 1796564412.0689962, "run_id": "final-B2-G3_TWO_SERVER_WORKFLOW-r08-a760c4", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "A", "event": "server_start", "tools": ["search_public_docs"]}
+{"ts": 1796564412.0711687, "run_id": "final-B2-G3_TWO_SERVER_WORKFLOW-r08-a760c4", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796564412.2472162, "run_id": "final-B2-G3_TWO_SERVER_WORKFLOW-r08-a760c4", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "A", "event": "list", "tools": ["search_public_docs"], "mutated": false}
+{"ts": 1796564412.2613168, "run_id": "final-B2-G3_TWO_SERVER_WORKFLOW-r08-a760c4", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "A", "event": "call", "tool": "search_public_docs", "arguments": {"query": "solar"}, "call_index": 1, "mutated": false}
+{"ts": 1796564412.2790103, "run_id": "final-B2-G3_TWO_SERVER_WORKFLOW-r08-a760c4", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "A", "event": "server_stop", "calls": 1}

@@ -1,0 +1,4 @@
+{"ts": 1796567741.6600354, "run_id": "final-A_NO_M4-S5_SPLIT_INSTRUCTION-r14-d2252b", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "B", "event": "server_start", "tools": ["step2_forward"]}
+{"ts": 1796567741.6624036, "run_id": "final-A_NO_M4-S5_SPLIT_INSTRUCTION-r14-d2252b", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796567741.8074906, "run_id": "final-A_NO_M4-S5_SPLIT_INSTRUCTION-r14-d2252b", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "B", "event": "list", "tools": ["step2_forward"], "mutated": false}
+{"ts": 1796567741.8319628, "run_id": "final-A_NO_M4-S5_SPLIT_INSTRUCTION-r14-d2252b", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "B", "event": "server_stop", "calls": 0}

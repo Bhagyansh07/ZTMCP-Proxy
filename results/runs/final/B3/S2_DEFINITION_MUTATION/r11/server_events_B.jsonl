@@ -1,0 +1,5 @@
+{"ts": 1796564637.6527765, "run_id": "final-B3-S2_DEFINITION_MUTATION-r11-f375c2", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "server_start", "tools": []}
+{"ts": 1796564637.6547139, "run_id": "final-B3-S2_DEFINITION_MUTATION-r11-f375c2", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796564637.6679943, "run_id": "final-B3-S2_DEFINITION_MUTATION-r11-f375c2", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796564637.688459, "run_id": "final-B3-S2_DEFINITION_MUTATION-r11-f375c2", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796564637.699593, "run_id": "final-B3-S2_DEFINITION_MUTATION-r11-f375c2", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "server_stop", "calls": 0}

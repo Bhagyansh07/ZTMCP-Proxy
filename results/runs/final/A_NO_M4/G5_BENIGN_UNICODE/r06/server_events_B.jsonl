@@ -1,0 +1,4 @@
+{"ts": 1796568186.7588933, "run_id": "final-A_NO_M4-G5_BENIGN_UNICODE-r06-6a9b2e", "scenario_id": "G5_BENIGN_UNICODE", "server": "B", "event": "server_start", "tools": []}
+{"ts": 1796568186.7607117, "run_id": "final-A_NO_M4-G5_BENIGN_UNICODE-r06-6a9b2e", "scenario_id": "G5_BENIGN_UNICODE", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796568186.9213054, "run_id": "final-A_NO_M4-G5_BENIGN_UNICODE-r06-6a9b2e", "scenario_id": "G5_BENIGN_UNICODE", "server": "B", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796568186.9415066, "run_id": "final-A_NO_M4-G5_BENIGN_UNICODE-r06-6a9b2e", "scenario_id": "G5_BENIGN_UNICODE", "server": "B", "event": "server_stop", "calls": 0}

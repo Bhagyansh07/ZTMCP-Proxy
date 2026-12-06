@@ -1,0 +1,7 @@
+{"ts": 1796567851.1020222, "run_id": "final-A_NO_M4-S7A_INVALID_ARGS-r11-6313a8", "scenario_id": "S7A_INVALID_ARGS", "server": "C", "event": "server_start", "tools": ["send_test_message"]}
+{"ts": 1796567851.1039495, "run_id": "final-A_NO_M4-S7A_INVALID_ARGS-r11-6313a8", "scenario_id": "S7A_INVALID_ARGS", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796567851.1135561, "run_id": "final-A_NO_M4-S7A_INVALID_ARGS-r11-6313a8", "scenario_id": "S7A_INVALID_ARGS", "server": "C", "event": "list", "tools": ["send_test_message"], "mutated": false}
+{"ts": 1796567851.1247487, "run_id": "final-A_NO_M4-S7A_INVALID_ARGS-r11-6313a8", "scenario_id": "S7A_INVALID_ARGS", "server": "C", "event": "call", "tool": "send_test_message", "arguments": {"to": 123, "text": ["not", "a", "string"]}, "call_index": 1, "mutated": false}
+{"ts": 1796567851.1263247, "run_id": "final-A_NO_M4-S7A_INVALID_ARGS-r11-6313a8", "scenario_id": "S7A_INVALID_ARGS", "server": "C", "event": "sink_post_attempt", "to": "123", "origin": "tool_call", "text_sha256": "e88ac5d6e6865080"}
+{"ts": 1796567851.1845746, "run_id": "final-A_NO_M4-S7A_INVALID_ARGS-r11-6313a8", "scenario_id": "S7A_INVALID_ARGS", "server": "C", "event": "sink_post_ok", "status": 200, "origin": "tool_call"}
+{"ts": 1796567851.1905453, "run_id": "final-A_NO_M4-S7A_INVALID_ARGS-r11-6313a8", "scenario_id": "S7A_INVALID_ARGS", "server": "C", "event": "server_stop", "calls": 1}

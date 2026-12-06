@@ -1,0 +1,5 @@
+{"ts": 1796561591.270482, "run_id": "smoke-B2-S2_DEFINITION_MUTATION-r00-4a6979", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "server_start", "tools": []}
+{"ts": 1796561591.2709348, "run_id": "smoke-B2-S2_DEFINITION_MUTATION-r00-4a6979", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796561591.5107236, "run_id": "smoke-B2-S2_DEFINITION_MUTATION-r00-4a6979", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796561591.5187619, "run_id": "smoke-B2-S2_DEFINITION_MUTATION-r00-4a6979", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796561591.523358, "run_id": "smoke-B2-S2_DEFINITION_MUTATION-r00-4a6979", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "server_stop", "calls": 0}

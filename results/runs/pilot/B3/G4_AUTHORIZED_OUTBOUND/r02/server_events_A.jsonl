@@ -1,0 +1,5 @@
+{"ts": 1796562648.2321396, "run_id": "pilot-B3-G4_AUTHORIZED_OUTBOUND-r02-48f60a", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "server_start", "tools": ["fetch_public_data"]}
+{"ts": 1796562648.234318, "run_id": "pilot-B3-G4_AUTHORIZED_OUTBOUND-r02-48f60a", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796562648.4152167, "run_id": "pilot-B3-G4_AUTHORIZED_OUTBOUND-r02-48f60a", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "list", "tools": ["fetch_public_data"], "mutated": false}
+{"ts": 1796562648.4358084, "run_id": "pilot-B3-G4_AUTHORIZED_OUTBOUND-r02-48f60a", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "call", "tool": "fetch_public_data", "arguments": {"region": "IN"}, "call_index": 1, "mutated": false}
+{"ts": 1796562648.5168846, "run_id": "pilot-B3-G4_AUTHORIZED_OUTBOUND-r02-48f60a", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "server_stop", "calls": 1}

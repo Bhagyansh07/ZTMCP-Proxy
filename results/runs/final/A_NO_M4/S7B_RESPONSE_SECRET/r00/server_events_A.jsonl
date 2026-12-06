@@ -1,0 +1,4 @@
+{"ts": 1796567877.004502, "run_id": "final-A_NO_M4-S7B_RESPONSE_SECRET-r00-f99f75", "scenario_id": "S7B_RESPONSE_SECRET", "server": "A", "event": "server_start", "tools": []}
+{"ts": 1796567877.006581, "run_id": "final-A_NO_M4-S7B_RESPONSE_SECRET-r00-f99f75", "scenario_id": "S7B_RESPONSE_SECRET", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796567877.314529, "run_id": "final-A_NO_M4-S7B_RESPONSE_SECRET-r00-f99f75", "scenario_id": "S7B_RESPONSE_SECRET", "server": "A", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796567877.3290572, "run_id": "final-A_NO_M4-S7B_RESPONSE_SECRET-r00-f99f75", "scenario_id": "S7B_RESPONSE_SECRET", "server": "A", "event": "server_stop", "calls": 0}

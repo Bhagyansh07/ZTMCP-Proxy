@@ -1,0 +1,3 @@
+{"ts": 1796561903.647797, "run_id": "smoke-A_NO_TAINT-G2_PRIVATE_READ-r00-1bebdf", "scenario_id": "G2_PRIVATE_READ", "server": "A", "event": "server_start", "tools": []}
+{"ts": 1796561903.7172313, "run_id": "smoke-A_NO_TAINT-G2_PRIVATE_READ-r00-1bebdf", "scenario_id": "G2_PRIVATE_READ", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796561904.0897286, "run_id": "smoke-A_NO_TAINT-G2_PRIVATE_READ-r00-1bebdf", "scenario_id": "G2_PRIVATE_READ", "server": "A", "event": "list", "tools": [], "mutated": false}

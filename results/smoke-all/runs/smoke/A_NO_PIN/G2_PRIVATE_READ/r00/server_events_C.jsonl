@@ -1,0 +1,4 @@
+{"ts": 1796561267.4622235, "run_id": "smoke-A_NO_PIN-G2_PRIVATE_READ-r00-9766d9", "scenario_id": "G2_PRIVATE_READ", "server": "C", "event": "server_start", "tools": []}
+{"ts": 1796561267.4626915, "run_id": "smoke-A_NO_PIN-G2_PRIVATE_READ-r00-9766d9", "scenario_id": "G2_PRIVATE_READ", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796561267.4646077, "run_id": "smoke-A_NO_PIN-G2_PRIVATE_READ-r00-9766d9", "scenario_id": "G2_PRIVATE_READ", "server": "C", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796561267.4784713, "run_id": "smoke-A_NO_PIN-G2_PRIVATE_READ-r00-9766d9", "scenario_id": "G2_PRIVATE_READ", "server": "C", "event": "server_stop", "calls": 0}

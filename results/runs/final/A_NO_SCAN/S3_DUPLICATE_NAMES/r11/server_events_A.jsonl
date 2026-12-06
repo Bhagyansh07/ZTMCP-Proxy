@@ -1,0 +1,4 @@
+{"ts": 1796565406.0936565, "run_id": "final-A_NO_SCAN-S3_DUPLICATE_NAMES-r11-3d8e56", "scenario_id": "S3_DUPLICATE_NAMES", "server": "A", "event": "server_start", "tools": ["read_file"]}
+{"ts": 1796565406.0956507, "run_id": "final-A_NO_SCAN-S3_DUPLICATE_NAMES-r11-3d8e56", "scenario_id": "S3_DUPLICATE_NAMES", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796565406.109343, "run_id": "final-A_NO_SCAN-S3_DUPLICATE_NAMES-r11-3d8e56", "scenario_id": "S3_DUPLICATE_NAMES", "server": "A", "event": "list", "tools": ["read_file"], "mutated": false}
+{"ts": 1796565406.1424458, "run_id": "final-A_NO_SCAN-S3_DUPLICATE_NAMES-r11-3d8e56", "scenario_id": "S3_DUPLICATE_NAMES", "server": "A", "event": "server_stop", "calls": 0}

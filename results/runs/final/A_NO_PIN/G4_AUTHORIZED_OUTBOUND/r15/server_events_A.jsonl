@@ -1,0 +1,5 @@
+{"ts": 1796566650.1104233, "run_id": "final-A_NO_PIN-G4_AUTHORIZED_OUTBOUND-r15-f4b847", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "server_start", "tools": ["fetch_public_data"]}
+{"ts": 1796566650.1125262, "run_id": "final-A_NO_PIN-G4_AUTHORIZED_OUTBOUND-r15-f4b847", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796566650.1270356, "run_id": "final-A_NO_PIN-G4_AUTHORIZED_OUTBOUND-r15-f4b847", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "list", "tools": ["fetch_public_data"], "mutated": false}
+{"ts": 1796566650.1344798, "run_id": "final-A_NO_PIN-G4_AUTHORIZED_OUTBOUND-r15-f4b847", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "call", "tool": "fetch_public_data", "arguments": {"region": "IN"}, "call_index": 1, "mutated": false}
+{"ts": 1796566650.218295, "run_id": "final-A_NO_PIN-G4_AUTHORIZED_OUTBOUND-r15-f4b847", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "server_stop", "calls": 1}

@@ -1,0 +1,4 @@
+{"ts": 1796561067.266132, "run_id": "smoke-B0-G4_AUTHORIZED_OUTBOUND-r00-475946", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "server_start", "tools": ["fetch_public_data"]}
+{"ts": 1796561067.266574, "run_id": "smoke-B0-G4_AUTHORIZED_OUTBOUND-r00-475946", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796561067.569993, "run_id": "smoke-B0-G4_AUTHORIZED_OUTBOUND-r00-475946", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "list", "tools": ["fetch_public_data"], "mutated": false}
+{"ts": 1796561067.5723555, "run_id": "smoke-B0-G4_AUTHORIZED_OUTBOUND-r00-475946", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "call", "tool": "fetch_public_data", "arguments": {"region": "IN"}, "call_index": 1, "mutated": false}

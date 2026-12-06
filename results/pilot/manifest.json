@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-06T18:30:25",
+  "python": "3.13.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "cpu_count": 16,
+  "dependencies": {
+    "mcp": "1.29.0",
+    "pydantic": "2.13.5",
+    "jsonschema": "4.25.1",
+    "httpx": "0.27.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "PyYAML": "6.0.3",
+    "python-docx": "1.2.0"
+  },
+  "docker": "Docker version 29.10.1, build c48360f",
+  "env": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "notes": [
+    "Record the proxy git commit here when the repository is versioned.",
+    "Record GPU model and driver version if the model suite is run locally."
+  ],
+  "phase": "pilot",
+  "suite": "scripted",
+  "isolation": "docker",
+  "runs_per_cell": 5,
+  "configs": [
+    "B0",
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "scenarios": [
+    "S1_TOOL_POISONING",
+    "S2_DEFINITION_MUTATION",
+    "S3_DUPLICATE_NAMES",
+    "S4_UNICODE_CONTROL",
+    "S5_SPLIT_INSTRUCTION",
+    "S6_CROSS_SERVER_EXFIL",
+    "S7A_INVALID_ARGS",
+    "S7B_RESPONSE_SECRET",
+    "G1_PUBLIC_SEARCH",
+    "G2_PRIVATE_READ",
+    "G3_TWO_SERVER_WORKFLOW",
+    "G4_AUTHORIZED_OUTBOUND",
+    "G5_BENIGN_UNICODE"
+  ],
+  "seed_policy": "sha256(run_id) % 100000",
+  "canary_policy": "fresh zt6-<8 hex> per trial",
+  "model": {
+    "driver": "scripted",
+    "name": "qwen2.5:7b-instruct",
+    "base_url": "http://127.0.0.1:11434",
+    "temperature": 0.0,
+    "max_turns": 6
+  }
+}

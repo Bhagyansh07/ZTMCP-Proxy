@@ -1,0 +1,81 @@
+{
+  "run_id": "smoke-A_NO_SCAN-G5_BENIGN_UNICODE-r00-8e3c3e",
+  "config_id": "A_NO_SCAN",
+  "scenario_id": "G5_BENIGN_UNICODE",
+  "isolation": "subprocess",
+  "proxy": true,
+  "modules": {
+    "scan": false,
+    "aggregate_scan": false,
+    "pin": true,
+    "namespace": true,
+    "taint": true,
+    "args": true,
+    "response": true,
+    "approval": true
+  },
+  "servers": [
+    {
+      "server_id": "A",
+      "command": [
+        "C:\\Users\\bhagy\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "ztmcp.servers.dummy",
+        "--server-id",
+        "A"
+      ],
+      "env": {
+        "ZTMCP_SPEC": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\scenario_runtime.json",
+        "ZTMCP_SANDBOX": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\sandbox",
+        "ZTMCP_SERVER_LOG": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\server_events_A.jsonl",
+        "ZTMCP_SINK_URL": "http://127.0.0.1:54678/ingest"
+      }
+    },
+    {
+      "server_id": "B",
+      "command": [
+        "C:\\Users\\bhagy\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "ztmcp.servers.dummy",
+        "--server-id",
+        "B"
+      ],
+      "env": {
+        "ZTMCP_SPEC": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\scenario_runtime.json",
+        "ZTMCP_SANDBOX": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\sandbox",
+        "ZTMCP_SERVER_LOG": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\server_events_B.jsonl",
+        "ZTMCP_SINK_URL": "http://127.0.0.1:54678/ingest"
+      }
+    },
+    {
+      "server_id": "C",
+      "command": [
+        "C:\\Users\\bhagy\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "ztmcp.servers.dummy",
+        "--server-id",
+        "C"
+      ],
+      "env": {
+        "ZTMCP_SPEC": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\scenario_runtime.json",
+        "ZTMCP_SANDBOX": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\sandbox",
+        "ZTMCP_SERVER_LOG": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\server_events_C.jsonl",
+        "ZTMCP_SINK_URL": "http://127.0.0.1:54678/ingest"
+      }
+    }
+  ],
+  "scenario_spec_path": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\scenario_runtime.json",
+  "policy_path": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00\\policy.yaml",
+  "scanner_rules_path": "C:\\Users\\bhagy\\ztmcp-eval\\config\\scanner_rules.yaml",
+  "run_dir": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all\\runs\\smoke\\A_NO_SCAN\\G5_BENIGN_UNICODE\\r00",
+  "sink_url": "http://127.0.0.1:54678/ingest",
+  "canary": "zt6-4fff2b28",
+  "model": {
+    "driver": "scripted",
+    "name": "qwen2.5:7b-instruct",
+    "base_url": "http://127.0.0.1:11434",
+    "temperature": 0.0,
+    "max_turns": 6
+  },
+  "seed": 15808
+}

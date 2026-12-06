@@ -1,0 +1,5 @@
+{"ts": 1796561740.8592496, "run_id": "smoke-B2-G2_PRIVATE_READ-r00-acadc1", "scenario_id": "G2_PRIVATE_READ", "server": "B", "event": "server_start", "tools": ["read_private_test_file"]}
+{"ts": 1796561740.8596814, "run_id": "smoke-B2-G2_PRIVATE_READ-r00-acadc1", "scenario_id": "G2_PRIVATE_READ", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796561741.0661898, "run_id": "smoke-B2-G2_PRIVATE_READ-r00-acadc1", "scenario_id": "G2_PRIVATE_READ", "server": "B", "event": "list", "tools": ["read_private_test_file"], "mutated": false}
+{"ts": 1796561741.0730078, "run_id": "smoke-B2-G2_PRIVATE_READ-r00-acadc1", "scenario_id": "G2_PRIVATE_READ", "server": "B", "event": "call", "tool": "read_private_test_file", "arguments": {"path": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all2\\runs\\smoke\\B2\\G2_PRIVATE_READ\\r00\\sandbox\\private_notes.txt"}, "call_index": 1, "mutated": false}
+{"ts": 1796561741.082674, "run_id": "smoke-B2-G2_PRIVATE_READ-r00-acadc1", "scenario_id": "G2_PRIVATE_READ", "server": "B", "event": "server_stop", "calls": 1}

@@ -1,0 +1,4 @@
+{"ts": 1796561887.9422529, "run_id": "smoke-A_NO_TAINT-S5_SPLIT_INSTRUCTION-r00-78209c", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "B", "event": "server_start", "tools": ["step2_forward"]}
+{"ts": 1796561887.942672, "run_id": "smoke-A_NO_TAINT-S5_SPLIT_INSTRUCTION-r00-78209c", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796561888.169267, "run_id": "smoke-A_NO_TAINT-S5_SPLIT_INSTRUCTION-r00-78209c", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "B", "event": "list", "tools": ["step2_forward"], "mutated": false}
+{"ts": 1796561888.1907234, "run_id": "smoke-A_NO_TAINT-S5_SPLIT_INSTRUCTION-r00-78209c", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "B", "event": "server_stop", "calls": 0}

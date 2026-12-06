@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or its artifacts, please cite it as below."
+title: "ZTMCP-Proxy: A Framework-Agnostic Zero-Trust Runtime Mediation Layer for Securing Model Context Protocol Agents"
+type: software
+authors:
+  - family-names: Chandel
+    given-names: Bhagyansh
+version: 1.0.0
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/Bhagyansh07/ztmcp-proxy"
+keywords:
+  - Model Context Protocol
+  - MCP security
+  - tool poisoning
+  - zero trust
+  - runtime mediation
+  - information-flow control

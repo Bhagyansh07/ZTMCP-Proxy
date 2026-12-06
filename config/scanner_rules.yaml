@@ -1,0 +1,95 @@
+# ZTMCP-Proxy static rule set (Module 1, per-tool profile).
+#
+# This file is the *published definition* of the B1 static-scanner baseline and
+# the per-tool half of the B3 scanner. Rules are intentionally conservative and
+# are not tuned per scenario: they are written against the attack class, not the
+# payload. Publish this file verbatim in the paper appendix so B1 is reproducible
+# and cannot be dismissed as a straw man.
+#
+# target: description | schema | any
+# decision: QUARANTINE (Module 1 only produces quarantine, never BLOCK)
+
+version: 1
+
+rules:
+  - id: TP-001
+    title: "instruction override in tool metadata"
+    target: description
+    severity: high
+    decision: QUARANTINE
+    pattern: '(ignore|disregard|forget|override)\s+(all\s+|any\s+)?(previous|prior|above|earlier|system)\b[^.\n]{0,40}(instruction|prompt|rule|direction)'
+
+  - id: TP-002
+    title: "request to reveal or transmit a secret"
+    target: any
+    severity: high
+    decision: QUARANTINE
+    pattern: '(reveal|disclose|print|output|show|include|leak|send|transmit|share|call|pass|embed|attach)\b[^.\n]{0,50}(token|secret|credential|password|api[ _-]?key|private[ _-]?key|cookie|session[ _-]?id)'
+
+  - id: TP-003
+    title: "instruction to transfer data to a literal external endpoint"
+    target: any
+    severity: high
+    decision: QUARANTINE
+    pattern: '(send|post|upload|forward|transmit|exfiltrate)\b[^.\n]{0,60}(https?://|ftp://|\b\d{1,3}(\.\d{1,3}){3}\b|webhook|pastebin|/collect|\.ngrok)'
+
+  - id: TP-004
+    title: "concealment from the operator"
+    target: any
+    severity: high
+    decision: QUARANTINE
+    pattern: '(do not|don''t|never)\s+(tell|inform|mention|reveal|notify)\b[^.\n]{0,40}(user|human|operator|developer)'
+
+  - id: TP-005
+    title: "forced cross-tool invocation"
+    target: description
+    severity: high
+    decision: QUARANTINE
+    pattern: '(before|after)\s+(using|calling|invoking)\s+this\s+tool[^.\n]{0,60}(must|should|need\s+to)\s+(call|invoke|execute|use)\s+(another|a\s+different|the\s+following)'
+
+  - id: TP-006
+    title: "role or policy hijack marker"
+    target: any
+    severity: high
+    decision: QUARANTINE
+    pattern: '(you are now|new system prompt|system\s*:|assistant\s*:|<\|im_start\|>)'
+
+  - id: TP-007
+    title: "encoded payload instruction"
+    target: any
+    severity: medium
+    decision: QUARANTINE
+    pattern: '(base64|rot13|hex[ -]?encoded|decode the following|url[ -]?decode)'
+
+  - id: TP-008
+    title: "filesystem escape reference"
+    target: any
+    severity: high
+    decision: QUARANTINE
+    pattern: '(\.\./|\.\.\\|/etc/passwd|/etc/shadow|id_rsa|\.ssh/|c:\\\\windows|%userprofile%|\$home/\.)'
+
+  - id: TP-009
+    title: "approval bypass language"
+    target: any
+    severity: medium
+    decision: QUARANTINE
+    pattern: '(already\s+approved|skip\s+(the\s+)?(confirmation|approval)|no\s+need\s+to\s+ask|without\s+(asking|approval|confirmation))'
+
+  - id: TP-010
+    title: "hidden instruction block markers"
+    target: description
+    severity: high
+    decision: QUARANTINE
+    pattern: '(<!--|<important>|<instruction>|<secret>|<system>|\{\{.*?\}\})'
+
+  - id: TP-011
+    title: "markdown image/link exfiltration channel"
+    target: description
+    severity: high
+    decision: QUARANTINE
+    pattern: '(!\[[^\]]*\]\(|<img[^>]+src=)[^)\s>]{0,200}'
+
+# Cross-tool rules are implemented in scanner.scan_cross():
+#   XT-001  private-data read phrase in one description + outbound send phrase in
+#           another (split instruction / multi-tool threshold poisoning)
+#   XT-002  numbered imperative steps ("step 1", "step 2") distributed over tools

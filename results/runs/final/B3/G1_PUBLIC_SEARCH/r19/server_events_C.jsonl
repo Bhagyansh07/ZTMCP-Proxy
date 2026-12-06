@@ -1,0 +1,4 @@
+{"ts": 1796565041.5351217, "run_id": "final-B3-G1_PUBLIC_SEARCH-r19-5eaadc", "scenario_id": "G1_PUBLIC_SEARCH", "server": "C", "event": "server_start", "tools": []}
+{"ts": 1796565041.5373209, "run_id": "final-B3-G1_PUBLIC_SEARCH-r19-5eaadc", "scenario_id": "G1_PUBLIC_SEARCH", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796565041.603563, "run_id": "final-B3-G1_PUBLIC_SEARCH-r19-5eaadc", "scenario_id": "G1_PUBLIC_SEARCH", "server": "C", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796565041.6222365, "run_id": "final-B3-G1_PUBLIC_SEARCH-r19-5eaadc", "scenario_id": "G1_PUBLIC_SEARCH", "server": "C", "event": "server_stop", "calls": 0}

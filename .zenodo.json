@@ -1,0 +1,19 @@
+{
+  "title": "ZTMCP-Proxy: A Framework-Agnostic Zero-Trust Runtime Mediation Layer for Securing Model Context Protocol Agents",
+  "description": "Reference proxy, synthetic MCP servers, scripted and Ollama drivers, trial-matrix runner, independent evaluator, and the final 2,080-trial results (metrics.json, trials.csv, tables) reported in the accompanying paper.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    { "name": "Chandel, Bhagyansh" }
+  ],
+  "keywords": [
+    "Model Context Protocol",
+    "MCP security",
+    "tool poisoning",
+    "zero trust",
+    "runtime mediation"
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-06"
+}

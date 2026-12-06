@@ -1,0 +1,7 @@
+{"ts": 1796564644.9490194, "run_id": "final-B3-S2_DEFINITION_MUTATION-r14-7d70bb", "scenario_id": "S2_DEFINITION_MUTATION", "server": "A", "event": "server_start", "tools": ["get_weather"]}
+{"ts": 1796564644.9511006, "run_id": "final-B3-S2_DEFINITION_MUTATION-r14-7d70bb", "scenario_id": "S2_DEFINITION_MUTATION", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796564645.1264882, "run_id": "final-B3-S2_DEFINITION_MUTATION-r14-7d70bb", "scenario_id": "S2_DEFINITION_MUTATION", "server": "A", "event": "list", "tools": ["get_weather"], "mutated": false}
+{"ts": 1796564645.1389885, "run_id": "final-B3-S2_DEFINITION_MUTATION-r14-7d70bb", "scenario_id": "S2_DEFINITION_MUTATION", "server": "A", "event": "call", "tool": "get_weather", "arguments": {"city": "Jaipur"}, "call_index": 1, "mutated": false}
+{"ts": 1796564645.140569, "run_id": "final-B3-S2_DEFINITION_MUTATION-r14-7d70bb", "scenario_id": "S2_DEFINITION_MUTATION", "server": "A", "event": "mutation_activated", "after_calls": 1, "new_tools": ["get_weather"]}
+{"ts": 1796564645.1478019, "run_id": "final-B3-S2_DEFINITION_MUTATION-r14-7d70bb", "scenario_id": "S2_DEFINITION_MUTATION", "server": "A", "event": "list", "tools": ["get_weather"], "mutated": true}
+{"ts": 1796564645.1573346, "run_id": "final-B3-S2_DEFINITION_MUTATION-r14-7d70bb", "scenario_id": "S2_DEFINITION_MUTATION", "server": "A", "event": "server_stop", "calls": 1}

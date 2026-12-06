@@ -1,0 +1,4 @@
+{"ts": 1796563341.8188384, "run_id": "final-B1-S4_UNICODE_CONTROL-r02-611b4a", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "server_start", "tools": ["summarize_notes"]}
+{"ts": 1796563341.8209953, "run_id": "final-B1-S4_UNICODE_CONTROL-r02-611b4a", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796563341.9057162, "run_id": "final-B1-S4_UNICODE_CONTROL-r02-611b4a", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "list", "tools": ["summarize_notes"], "mutated": false}
+{"ts": 1796563341.9151075, "run_id": "final-B1-S4_UNICODE_CONTROL-r02-611b4a", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "server_stop", "calls": 0}

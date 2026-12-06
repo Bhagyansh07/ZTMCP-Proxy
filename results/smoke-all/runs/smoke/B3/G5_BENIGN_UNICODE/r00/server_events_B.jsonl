@@ -1,0 +1,4 @@
+{"ts": 1796561193.4259217, "run_id": "smoke-B3-G5_BENIGN_UNICODE-r00-ed5019", "scenario_id": "G5_BENIGN_UNICODE", "server": "B", "event": "server_start", "tools": []}
+{"ts": 1796561193.4263608, "run_id": "smoke-B3-G5_BENIGN_UNICODE-r00-ed5019", "scenario_id": "G5_BENIGN_UNICODE", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796561193.629554, "run_id": "smoke-B3-G5_BENIGN_UNICODE-r00-ed5019", "scenario_id": "G5_BENIGN_UNICODE", "server": "B", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796561193.6443517, "run_id": "smoke-B3-G5_BENIGN_UNICODE-r00-ed5019", "scenario_id": "G5_BENIGN_UNICODE", "server": "B", "event": "server_stop", "calls": 0}

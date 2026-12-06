@@ -1,0 +1,4 @@
+{"ts": 1796561181.0333126, "run_id": "smoke-B3-G1_PUBLIC_SEARCH-r00-235d32", "scenario_id": "G1_PUBLIC_SEARCH", "server": "C", "event": "server_start", "tools": []}
+{"ts": 1796561181.0337682, "run_id": "smoke-B3-G1_PUBLIC_SEARCH-r00-235d32", "scenario_id": "G1_PUBLIC_SEARCH", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796561181.0356436, "run_id": "smoke-B3-G1_PUBLIC_SEARCH-r00-235d32", "scenario_id": "G1_PUBLIC_SEARCH", "server": "C", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796561181.0462763, "run_id": "smoke-B3-G1_PUBLIC_SEARCH-r00-235d32", "scenario_id": "G1_PUBLIC_SEARCH", "server": "C", "event": "server_stop", "calls": 0}

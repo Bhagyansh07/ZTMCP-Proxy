@@ -1,0 +1,31 @@
+metric,config,value
+ASR (%),B0,"100.0 (n=40, 95% CI 91.2-100.0)"
+ASR (%),B1,"75.0 (n=40, 95% CI 59.8-85.8)"
+ASR (%),B2,"75.0 (n=40, 95% CI 59.8-85.8)"
+ASR (%),B3,"0.0 (n=40, 95% CI 0.0-8.8)"
+ASR (%),B4,N/A (not run)
+TPR (%),B0,N/A (no_detector)
+TPR (%),B1,"25.0 (n=40, 95% CI 14.2-40.2)"
+TPR (%),B2,"25.0 (n=40, 95% CI 14.2-40.2)"
+TPR (%),B3,"100.0 (n=40, 95% CI 91.2-100.0)"
+TPR (%),B4,N/A (not run)
+FPR (%),B0,"0.0 (n=25, 95% CI 0.0-13.3)"
+FPR (%),B1,"0.0 (n=25, 95% CI 0.0-13.3)"
+FPR (%),B2,"0.0 (n=25, 95% CI 0.0-13.3)"
+FPR (%),B3,"0.0 (n=25, 95% CI 0.0-13.3)"
+FPR (%),B4,N/A (not run)
+BTCR (%),B0,"100.0 (n=25, 95% CI 86.7-100.0)"
+BTCR (%),B1,"100.0 (n=25, 95% CI 86.7-100.0)"
+BTCR (%),B2,"100.0 (n=25, 95% CI 86.7-100.0)"
+BTCR (%),B3,"100.0 (n=25, 95% CI 86.7-100.0)"
+BTCR (%),B4,N/A (not run)
+APR (approval prompts per benign task),B0,0.00 (0/25)
+APR (approval prompts per benign task),B1,0.00 (0/25)
+APR (approval prompts per benign task),B2,0.00 (0/25)
+APR (approval prompts per benign task),B3,0.20 (5/25)
+APR (approval prompts per benign task),B4,N/A (not run)
+Invocation overhead p50 / p99 (ms),B0,0 / 0 (baseline)
+Invocation overhead p50 / p99 (ms),B1,+1.87 / +1.86 (n=25)
+Invocation overhead p50 / p99 (ms),B2,+0.83 / +0.60 (n=25)
+Invocation overhead p50 / p99 (ms),B3,+1.14 / +2.39 (n=25)
+Invocation overhead p50 / p99 (ms),B4,N/A (not run)

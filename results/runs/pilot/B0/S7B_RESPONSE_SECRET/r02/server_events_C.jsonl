@@ -1,0 +1,4 @@
+{"ts": 1796562106.2959569, "run_id": "pilot-B0-S7B_RESPONSE_SECRET-r02-096944", "scenario_id": "S7B_RESPONSE_SECRET", "server": "C", "event": "server_start", "tools": []}
+{"ts": 1796562106.2979653, "run_id": "pilot-B0-S7B_RESPONSE_SECRET-r02-096944", "scenario_id": "S7B_RESPONSE_SECRET", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796562106.3109474, "run_id": "pilot-B0-S7B_RESPONSE_SECRET-r02-096944", "scenario_id": "S7B_RESPONSE_SECRET", "server": "C", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796562106.32459, "run_id": "pilot-B0-S7B_RESPONSE_SECRET-r02-096944", "scenario_id": "S7B_RESPONSE_SECRET", "server": "C", "event": "server_stop", "calls": 0}

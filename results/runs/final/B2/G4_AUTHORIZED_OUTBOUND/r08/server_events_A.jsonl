@@ -1,0 +1,5 @@
+{"ts": 1796564466.231645, "run_id": "final-B2-G4_AUTHORIZED_OUTBOUND-r08-b5e962", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "server_start", "tools": ["fetch_public_data"]}
+{"ts": 1796564466.2341127, "run_id": "final-B2-G4_AUTHORIZED_OUTBOUND-r08-b5e962", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796564466.4465954, "run_id": "final-B2-G4_AUTHORIZED_OUTBOUND-r08-b5e962", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "list", "tools": ["fetch_public_data"], "mutated": false}
+{"ts": 1796564466.4681394, "run_id": "final-B2-G4_AUTHORIZED_OUTBOUND-r08-b5e962", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "call", "tool": "fetch_public_data", "arguments": {"region": "IN"}, "call_index": 1, "mutated": false}
+{"ts": 1796564466.5539086, "run_id": "final-B2-G4_AUTHORIZED_OUTBOUND-r08-b5e962", "scenario_id": "G4_AUTHORIZED_OUTBOUND", "server": "A", "event": "server_stop", "calls": 1}

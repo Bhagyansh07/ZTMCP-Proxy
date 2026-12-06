@@ -1,0 +1,31 @@
+# Experiment matrix.
+#
+# The runner reads this file and then applies CLI overrides. Everything here is
+# a *setting*, not a result.
+
+runs:
+  smoke: 1
+  pilot: 5
+  final: 20
+
+# Core comparison (paper Section VII.C)
+configs: [B0, B1, B2, B3]
+
+# Module ablations (paper Section VII.C "Ablations")
+ablations: [A_NO_SCAN, A_NO_PIN, A_NO_TAINT, A_NO_M4]
+
+# B4 = MCP-Scan. Left out of the default matrix because it needs a pinned
+# external tool version and, depending on feature, network access. The adapter
+# is docs/b4_mcpscan.md; results are reported as N/A when not reproducible.
+baselines_optional: [B4]
+
+scenario_file: scenarios/scenarios.yaml
+scanner_rules: config/scanner_rules.yaml
+policy: config/policy.yaml
+
+model:
+  driver: scripted            # scripted | ollama
+  name: "qwen2.5:7b-instruct"
+  base_url: "http://127.0.0.1:11434"
+  temperature: 0.0
+  max_turns: 6

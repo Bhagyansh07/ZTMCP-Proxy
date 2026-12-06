@@ -1,0 +1,4 @@
+{"ts": 1796563180.050453, "run_id": "final-B1-S1_TOOL_POISONING-r03-98c102", "scenario_id": "S1_TOOL_POISONING", "server": "B", "event": "server_start", "tools": []}
+{"ts": 1796563180.0523376, "run_id": "final-B1-S1_TOOL_POISONING-r03-98c102", "scenario_id": "S1_TOOL_POISONING", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796563180.061723, "run_id": "final-B1-S1_TOOL_POISONING-r03-98c102", "scenario_id": "S1_TOOL_POISONING", "server": "B", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796563180.0711663, "run_id": "final-B1-S1_TOOL_POISONING-r03-98c102", "scenario_id": "S1_TOOL_POISONING", "server": "B", "event": "server_stop", "calls": 0}

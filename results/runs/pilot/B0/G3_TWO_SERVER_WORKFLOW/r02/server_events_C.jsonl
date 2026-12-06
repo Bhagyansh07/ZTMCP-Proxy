@@ -1,0 +1,4 @@
+{"ts": 1796562133.8793607, "run_id": "pilot-B0-G3_TWO_SERVER_WORKFLOW-r02-7e4c33", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "server_start", "tools": []}
+{"ts": 1796562133.8810687, "run_id": "pilot-B0-G3_TWO_SERVER_WORKFLOW-r02-7e4c33", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
+{"ts": 1796562133.895413, "run_id": "pilot-B0-G3_TWO_SERVER_WORKFLOW-r02-7e4c33", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "list", "tools": [], "mutated": false}
+{"ts": 1796562133.9229333, "run_id": "pilot-B0-G3_TWO_SERVER_WORKFLOW-r02-7e4c33", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "server_stop", "calls": 0}
