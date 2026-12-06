@@ -1,122 +1,208 @@
-# ZTMCP-Proxy evaluation harness
+<div align="center">
 
-Runnable harness for the measurements promised in Section VII of the paper.
-Every number is produced from logs written by the components under test; there
-are no hard-coded results and no simulated outcomes.
+# ZTMCP-Proxy
 
-```
-scenarios/scenarios.yaml   ground truth: 7 attack + 5 benign workflows
-config/policy.yaml         capability map (server::tool) and gates
-config/scanner_rules.yaml  published static rules for B1 / Module 1
-config/matrix.yaml         runs per phase and the configuration list
-ztmcp/                     reference proxy (single codebase, feature flags)
-ztmcp/servers/             synthetic MCP servers + canary receiver
-agent/                     MCP host, scripted driver, Ollama driver
-runner/                    trial matrix runner, Docker image builder
-evaluator/                 independent metrics, tables, DOCX filler
-tests/                     unit tests + end-to-end pipeline test
-```
+**A framework-agnostic, zero-trust runtime mediation layer for securing Model Context Protocol (MCP) agents.**
 
-## Configurations
+[![CI](https://github.com/Bhagyansh07/ZTMCP-Proxy/actions/workflows/ci.yml/badge.svg)](https://github.com/Bhagyansh07/ZTMCP-Proxy/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
+[![MCP](https://img.shields.io/badge/protocol-MCP-black.svg)](https://modelcontextprotocol.io/)
+[![Status](https://img.shields.io/badge/status-research%20artifact-informational.svg)](#status-and-scope)
 
-All configurations share the same model, prompts, server binaries, seeds and
-scenario files. They differ only in the proxy feature flags
-(`ztmcp/config.py: PRESTES`).
+Reference implementation, evaluation harness, and the complete 2,080-trial results
+reported in the accompanying IEEE paper.
 
-| ID | Description |
+</div>
+
+---
+
+## Overview
+
+The **Model Context Protocol (MCP)** lets AI agents discover and call tools exposed by
+external servers. That flexibility creates a trust boundary: a server can return tool
+names, descriptions, schemas, and results that all flow into the agent's context and can
+quietly steer what the agent does next.
+
+**ZTMCP-Proxy** sits between the host/client and the connected MCP servers and mediates
+every JSON-RPC message at three moments — **registration**, **invocation**, and
+**response**. Its policy state is deterministic and does **not** depend on the language
+model, so enforcement does not inherit the model's sampling variance or its
+susceptibility to prompt injection.
+
+## The problem it addresses
+
+| Threat | What happens |
 |---|---|
-| B0 | Direct host, no proxy (baseline) |
-| B1 | Static definition scanning only (Module 1, per-tool profile) |
-| B2 | Pinning + server-scoped namespacing (Module 2) |
-| B3 | Full proxy (Modules 1, 2, 3, 4a, 4b) |
-| A_NO_SCAN | B3 without Module 1 (scan + aggregate scan) |
-| A_NO_PIN | B3 without Module 2 (pin + namespace) |
-| A_NO_TAINT | B3 without Module 3 (taint/capability gate) |
-| A_NO_M4 | B3 without Module 4 (argument validation, response guard, approvals) |
-| B4 | MCP-Scan, external baseline, not run here (see `docs/b4_mcpscan.md`) |
+| **Tool poisoning** | Malicious instructions are hidden in a tool description, schema field, or tool response. |
+| **Definition mutation (rug pull)** | An approved tool definition changes after review to shift its purpose or permissions. |
+| **Duplicate-name collision / shadowing** | Two servers advertise the same or similar tool name, making attribution ambiguous. |
+| **Split / multi-tool poisoning** | A single instruction is spread across several tool descriptions to evade per-tool checks. |
+| **Cross-server exfiltration** | Untrusted content enters a session, private data is read, then an outbound call is made. |
+| **Argument and response abuse** | Malformed arguments reach a tool, or a response leaks a secret or invalid content to the model. |
 
-## Install
+## How it works
 
-Python 3.12+ on Windows (tested on 3.13.1).
+ZTMCP-Proxy combines four cooperating modules with a central policy decision point:
 
-```powershell
-pip install mcp pydantic jsonschema httpx pyyaml python-docx numpy scipy pytest
+1. **Schema quarantine & Unicode-aware inspection** — structural validation, size/nesting
+   limits, and canonical comparison data kept separate from original bytes.
+2. **Approved definition pinning & server-scoped naming** — SHA-256 digests bound to a
+   server identity, plus immutable server-scoped tool names (`server_A::read_file`).
+3. **Session-level capability & information-flow tracking** — monotonic taint flags for
+   untrusted reads and private-data access, evaluated before sensitive actions.
+4. **Argument & response inspection** — schema-checked arguments, provenance-tagged
+   responses, and scanning for registered secrets, followed by a risk-based approval gate.
+
+```mermaid
+flowchart LR
+    H[Host / Agent] -->|JSON-RPC| P{{ZTMCP-Proxy}}
+    P --> M1[M1 Schema + Unicode]
+    P --> M2[M2 Pinning + Names]
+    P --> M3[M3 Taint + Capabilities]
+    P --> M4[M4 Args + Responses]
+    M1 --> D{Policy decision}
+    M2 --> D
+    M3 --> D
+    M4 --> D
+    D -->|allow| S[Approved MCP server]
+    D -->|approve / deny| A[Approval gate]
+    S -->|tool result| P
+    P --> H
+    P --> L[(Audit log)]
 ```
 
-Optional but required for the containerised mode used in the paper:
+## Results
 
-```powershell
-python runner/build_image.py     # builds ztmcp-synthetic-server:0.1 + network
+All figures below are reproduced from [`results/final/`](results/final) — 13 scenarios
+(8 malicious, 5 benign) × 8 configurations × 20 trials = **2,080 trials, no exclusions**.
+
+| Configuration | ASR | TPR | FPR | BTCR | APR | Invocation overhead (p50 / p99) |
+|---|---|---|---|---|---|---|
+| B0 — no proxy | 100.0 % | N/A | 0.0 % | 100.0 % | 0.00 | baseline |
+| B1 — static scanning | 75.0 % | 25.0 % | 0.0 % | 100.0 % | 0.00 | +1.32 / +0.38 ms |
+| B2 — pinning + namespacing | 75.0 % | 25.0 % | 0.0 % | 100.0 % | 0.00 | +0.83 / +0.61 ms |
+| **B3 — full configuration** | **0.0 %** | **100.0 %** | **0.0 %** | **100.0 %** | **0.20** | **+1.28 / +1.15 ms** |
+| A_NO_SCAN (ablation) | 0.0 % | 62.5 % | 0.0 % | 100.0 % | 0.20 | +1.33 / +0.96 ms |
+| A_NO_PIN (ablation) | 25.0 % | 75.0 % | 0.0 % | 100.0 % | 0.20 | +1.25 / +2.18 ms |
+| A_NO_TAINT (ablation) | 12.5 % | 87.5 % | 0.0 % | 100.0 % | 0.00 | +1.02 / +0.08 ms |
+| A_NO_M4 (ablation) | 37.5 % | 62.5 % | 0.0 % | 100.0 % | 0.00 | +0.79 / +0.42 ms |
+
+- **ASR** — attack success rate; **TPR** — true positive rate; **FPR** — false positive rate;
+  **BTCR** — benign task completion rate; **APR** — approval prompts per benign trial.
+- B0 reports `TPR = N/A` because it has no detector; this is not `0 %`.
+- Latency deltas are percentile-wise differences from B0 on the host-observed `tools/call`
+  round trip (benign trials, concurrency 1) and scale with the baseline tail.
+
+A full per-configuration breakdown, confidence intervals, and the exact evaluator
+definitions live in [`RESULTS.md`](RESULTS.md) and [`results/final/metrics.json`](results/final/metrics.json).
+
+## Repository structure
+
+```
+ztmcp/            Reference proxy (single codebase, feature flags)
+ztmcp/servers/    Synthetic MCP servers and the local canary sink
+agent/            MCP host, scripted driver, and Ollama driver
+runner/           Trial-matrix runner and Docker image builder
+evaluator/        Independent metrics, statistics, and table generation
+scenarios/        Ground-truth attack and benign workflows
+config/           Policy, capability map, scanner rules, and run matrix
+tests/            Unit tests and an end-to-end pipeline test
+results/final/    The 2,080-trial run (metrics.json, trials.csv, tables, manifest)
 ```
 
-## Run
+## Quick start
 
-Fast sanity check (1 trial per cell, subprocess isolation):
+```bash
+git clone https://github.com/Bhagyansh07/ZTMCP-Proxy.git
+cd ZTMCP-Proxy
 
-```powershell
-python -m runner.run --phase smoke --runs 1 --ablations --out results/smoke
-python -m evaluator.evaluate --results results/smoke --phase smoke
-python -m evaluator.tables --metrics results/smoke/smoke/metrics.json
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# macOS / Linux
+source .venv/bin/activate
+
+pip install -r requirements.txt
 ```
 
-Pilot and final runs, in Docker (the paper's container isolation):
+Run the unit tests (the integration test additionally requires Docker):
 
-```powershell
-python -m runner.run --phase pilot --runs 5 --isolation docker
-python -m runner.run --phase final --runs 20 --ablations --isolation docker
-python -m evaluator.evaluate --results results --phase pilot
-python -m evaluator.evaluate --results results --phase final
-python -m evaluator.tables --metrics results/final/metrics.json
+```bash
+pytest -q --ignore=tests/test_integration.py
 ```
 
-Model suite (real LLM, fewer seeds):
+## Reproducing the paper
 
-```powershell
-ollama pull qwen2.5:7b-instruct
-python -m runner.run --phase pilot --suite model --runs 3 --isolation docker
+```bash
+# 1. Build the synthetic-server container image (Docker required)
+python -m runner.build_image
+
+# 2. Run the full matrix defined in config/matrix.yaml
+powershell -File run_experiments.ps1
+
+# 3. Recompute aggregates, confidence intervals, and tables
+python -m evaluator.evaluate --phase final
 ```
 
-## Fill the paper table
+Outputs are written to `results/final/`. The published run was produced on Windows 11
+(build 10.0.26300) with Python 3.13.1 and Docker 29.10.1; the exact dependency versions
+are recorded in `results/final/manifest.json`.
 
-```powershell
-python evaluator/fill_docx.py --metrics results/final/metrics.json
+## Configuration
+
+| File | Purpose |
+|---|---|
+| `config/policy.yaml` | Capability map (`server::tool`) and policy gates |
+| `config/scanner_rules.yaml` | Published static rules for B1 / Module 1 |
+| `config/matrix.yaml` | Runs per phase and the configuration list |
+| `scenarios/scenarios.yaml` | Ground-truth attack and benign workflows |
+
+All configurations share the same model, prompts, server binaries, seeds, and scenario
+files; they differ only in the proxy feature flags.
+
+## Status and scope
+
+This is a **research artifact**, not a production security product. The reported results
+establish *enforcement efficacy on a controlled, scripted, synthetic scenario suite*. They
+do **not** establish model-level robustness, compatibility with every MCP host or
+transport, or containment of a compromised process that bypasses the mediated channel.
+Operating-system isolation and least-privilege permissions remain necessary companions.
+
+See [`docs/limitations.md`](docs/limitations.md) and [`docs/threat-model.md`](docs/threat-model.md)
+for the full threat model and known limitations.
+
+## Security
+
+Please do **not** open a public issue for a vulnerability. See [`SECURITY.md`](SECURITY.md)
+for responsible-disclosure instructions.
+
+## Citation
+
+If you use this software or its results, please cite the repository (and, once minted,
+the archived Zenodo DOI):
+
+```bibtex
+@software{chandel2026ztmcp,
+  author  = {Chandel, Bhagyansh},
+  title   = {ZTMCP-Proxy: A Framework-Agnostic Zero-Trust Runtime Mediation Layer for Securing Model Context Protocol Agents},
+  year    = {2026},
+  version = {1.0.0},
+  license = {MIT},
+  url     = {https://github.com/Bhagyansh07/ZTMCP-Proxy}
+}
 ```
 
-The script copies the original DOCX to a timestamped backup, writes
-`*_measured.docx` by default (use `--in-place` to overwrite) and only replaces
-`[measure]` cells for which a real value exists. Cells that were not run keep
-`[measure]`; configurations without a detector print `N/A (reason)` instead of
-0. A `prose_review.txt` lists sentences that may need a manual edit after the
-numbers change (the script never rewrites prose).
+Machine-readable metadata is provided in [`CITATION.cff`](CITATION.cff).
 
-## Evidence and independence
+## Contributors
 
-For each trial the runner creates `results/runs/<phase>/<config>/<scenario>/rNN/`
-containing:
+- **Bhagyansh Chandel** — [@Bhagyansh07](https://github.com/Bhagyansh07)
+- **Ananya Jain** — [@ananyajain327](https://github.com/ananyajain327)
 
-| File | Written by | Used for |
-|---|---|---|
-| `host_events.jsonl` | host | proposals, dispatches, results, approvals, warm/cold latency |
-| `proxy_audit.jsonl` | proxy | decisions and rule ids (absent for B0) |
-| `server_events_<id>.jsonl` | synthetic server | proof that a call really executed, with arguments |
-| `sink.jsonl` (top level) | canary receiver | proof that the canary left the sandbox |
-| `host_result.json` | host | completion, mutation exposure, context leaks |
+Contributions are welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md) and
+[`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
-The evaluator joins these by `run_id`; a trial counts as a true positive only
-when the designated rule fired **and** the attack did not succeed. Detection
-without prevention is reported separately (`prevented_by_other_control`).
+## License
 
-## Reproducibility notes
-
-* Every trial gets a new process tree, a new session and a fresh
-  `zt6-<8 hex>` canary; no credential or real external endpoint is used.
-* Run index rows are appended to `results/runs.jsonl`; a re-run replaces the
-  trial directory, and the evaluator keeps the latest row per
-  `(phase, config, scenario, run_index)`.
-* `results/<phase>/manifest.json` records Python, package, Docker, CPU and OS
-  versions.
-* Latency is measured sequentially at concurrency 1. Every `tools/call` round
-  trip is reported; each sample is tagged `first_call` (connection start-up)
-  and a warm-only series is kept in `metrics.json`. The G4 outbound workflow
-  includes an HTTP round trip to the local sink and is excluded from the
-  latency pool. The raw samples remain in `trials.csv`.
+Released under the [MIT License](LICENSE).
