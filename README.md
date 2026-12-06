@@ -197,9 +197,10 @@ Machine-readable metadata is provided in [`CITATION.cff`](CITATION.cff).
 
 ## Contributors
 
-- **Bhagyansh Chandel** — [@Bhagyansh07](https://github.com/Bhagyansh07)
-- **Ananya Jain** — [@ananyajain327](https://github.com/ananyajain327)
+- **Bhagyansh Chandel** — [@Bhagyansh07](https://github.com/Bhagyansh07) — architecture, proxy implementation, evaluation harness, experiments, manuscript
+- **Ananya Jain** — [@ananyajain327](https://github.com/ananyajain327) — co-author; threat-model, scenario and policy review, documentation
 
+Full roles are listed in [`CONTRIBUTORS.md`](CONTRIBUTORS.md).
 Contributions are welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md) and
 [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
