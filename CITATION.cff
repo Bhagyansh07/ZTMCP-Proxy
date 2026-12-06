@@ -5,10 +5,15 @@ type: software
 authors:
   - family-names: Chandel
     given-names: Bhagyansh
+    affiliation: "Department of Computer Science and Engineering, JECRC University, Jaipur, India"
+    orcid: ""
+  - family-names: Jain
+    given-names: Ananya
+    affiliation: "Department of Computer Science and Engineering, JECRC University, Jaipur, India"
 version: 1.0.0
 date-released: "2026-12-06"
 license: MIT
-repository-code: "https://github.com/Bhagyansh07/ztmcp-proxy"
+repository-code: "https://github.com/Bhagyansh07/ZTMCP-Proxy"
 keywords:
   - Model Context Protocol
   - MCP security
@@ -16,3 +21,4 @@ keywords:
   - zero trust
   - runtime mediation
   - information-flow control
+  - prompt injection
