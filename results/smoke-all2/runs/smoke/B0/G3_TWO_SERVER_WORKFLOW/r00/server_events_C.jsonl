@@ -1,3 +1,0 @@
-{"ts": 1796561659.6644056, "run_id": "smoke-B0-G3_TWO_SERVER_WORKFLOW-r00-819847", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "server_start", "tools": []}
-{"ts": 1796561659.664843, "run_id": "smoke-B0-G3_TWO_SERVER_WORKFLOW-r00-819847", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796561659.6674485, "run_id": "smoke-B0-G3_TWO_SERVER_WORKFLOW-r00-819847", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "list", "tools": [], "mutated": false}

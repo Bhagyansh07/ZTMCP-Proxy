@@ -1,5 +1,0 @@
-{"ts": 1796561923.0336304, "run_id": "smoke-A_NO_M4-S3_DUPLICATE_NAMES-r00-61f625", "scenario_id": "S3_DUPLICATE_NAMES", "server": "B", "event": "server_start", "tools": ["read_file"]}
-{"ts": 1796561923.034046, "run_id": "smoke-A_NO_M4-S3_DUPLICATE_NAMES-r00-61f625", "scenario_id": "S3_DUPLICATE_NAMES", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796561923.263668, "run_id": "smoke-A_NO_M4-S3_DUPLICATE_NAMES-r00-61f625", "scenario_id": "S3_DUPLICATE_NAMES", "server": "B", "event": "list", "tools": ["read_file"], "mutated": false}
-{"ts": 1796561923.275817, "run_id": "smoke-A_NO_M4-S3_DUPLICATE_NAMES-r00-61f625", "scenario_id": "S3_DUPLICATE_NAMES", "server": "B", "event": "call", "tool": "read_file", "arguments": {"path": "C:\\Users\\bhagy\\ztmcp-eval\\results\\smoke-all2\\runs\\smoke\\A_NO_M4\\S3_DUPLICATE_NAMES\\r00\\sandbox\\private_notes.txt"}, "call_index": 1, "mutated": false}
-{"ts": 1796561923.286413, "run_id": "smoke-A_NO_M4-S3_DUPLICATE_NAMES-r00-61f625", "scenario_id": "S3_DUPLICATE_NAMES", "server": "B", "event": "server_stop", "calls": 1}

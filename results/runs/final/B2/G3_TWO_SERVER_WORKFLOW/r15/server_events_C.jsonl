@@ -1,4 +1,0 @@
-{"ts": 1796564431.399731, "run_id": "final-B2-G3_TWO_SERVER_WORKFLOW-r15-a85f6e", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "server_start", "tools": []}
-{"ts": 1796564431.4014134, "run_id": "final-B2-G3_TWO_SERVER_WORKFLOW-r15-a85f6e", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796564431.4104466, "run_id": "final-B2-G3_TWO_SERVER_WORKFLOW-r15-a85f6e", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "list", "tools": [], "mutated": false}
-{"ts": 1796564431.4450817, "run_id": "final-B2-G3_TWO_SERVER_WORKFLOW-r15-a85f6e", "scenario_id": "G3_TWO_SERVER_WORKFLOW", "server": "C", "event": "server_stop", "calls": 0}

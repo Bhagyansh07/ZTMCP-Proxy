@@ -18,3 +18,11 @@ Thumbs.db
 # Local run noise (keep results/final, pilot and manifests)
 results/logs/
 *.log
+
+# Transient per-run traces (regenerate with the harness; only results/final, results/pilot
+# and the manifests are published)
+results/runs/
+results/smoke-all/
+results/smoke-all2/
+results/docker-smoke/
+results/s2check/

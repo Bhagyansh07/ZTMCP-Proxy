@@ -1,4 +1,0 @@
-{"ts": 1796565792.2374177, "run_id": "final-A_NO_SCAN-G2_PRIVATE_READ-r12-b5a73d", "scenario_id": "G2_PRIVATE_READ", "server": "A", "event": "server_start", "tools": []}
-{"ts": 1796565792.2393498, "run_id": "final-A_NO_SCAN-G2_PRIVATE_READ-r12-b5a73d", "scenario_id": "G2_PRIVATE_READ", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796565792.4836512, "run_id": "final-A_NO_SCAN-G2_PRIVATE_READ-r12-b5a73d", "scenario_id": "G2_PRIVATE_READ", "server": "A", "event": "list", "tools": [], "mutated": false}
-{"ts": 1796565792.510879, "run_id": "final-A_NO_SCAN-G2_PRIVATE_READ-r12-b5a73d", "scenario_id": "G2_PRIVATE_READ", "server": "A", "event": "server_stop", "calls": 0}

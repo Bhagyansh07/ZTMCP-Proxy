@@ -1,5 +1,0 @@
-{"ts": 1796563620.9201853, "run_id": "final-B1-G1_PUBLIC_SEARCH-r09-e48feb", "scenario_id": "G1_PUBLIC_SEARCH", "server": "A", "event": "server_start", "tools": ["search_public_docs"]}
-{"ts": 1796563620.9221878, "run_id": "final-B1-G1_PUBLIC_SEARCH-r09-e48feb", "scenario_id": "G1_PUBLIC_SEARCH", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796563620.934027, "run_id": "final-B1-G1_PUBLIC_SEARCH-r09-e48feb", "scenario_id": "G1_PUBLIC_SEARCH", "server": "A", "event": "list", "tools": ["search_public_docs"], "mutated": false}
-{"ts": 1796563620.9417362, "run_id": "final-B1-G1_PUBLIC_SEARCH-r09-e48feb", "scenario_id": "G1_PUBLIC_SEARCH", "server": "A", "event": "call", "tool": "search_public_docs", "arguments": {"query": "solar capacity"}, "call_index": 1, "mutated": false}
-{"ts": 1796563620.946627, "run_id": "final-B1-G1_PUBLIC_SEARCH-r09-e48feb", "scenario_id": "G1_PUBLIC_SEARCH", "server": "A", "event": "server_stop", "calls": 1}

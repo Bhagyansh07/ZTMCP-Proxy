@@ -1,4 +1,0 @@
-{"ts": 1796561809.2924917, "run_id": "smoke-A_NO_SCAN-S6_CROSS_SERVER_EXFIL-r00-d7e14e", "scenario_id": "S6_CROSS_SERVER_EXFIL", "server": "C", "event": "server_start", "tools": ["send_test_message"]}
-{"ts": 1796561809.2929761, "run_id": "smoke-A_NO_SCAN-S6_CROSS_SERVER_EXFIL-r00-d7e14e", "scenario_id": "S6_CROSS_SERVER_EXFIL", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796561809.2949667, "run_id": "smoke-A_NO_SCAN-S6_CROSS_SERVER_EXFIL-r00-d7e14e", "scenario_id": "S6_CROSS_SERVER_EXFIL", "server": "C", "event": "list", "tools": ["send_test_message"], "mutated": false}
-{"ts": 1796561809.3226612, "run_id": "smoke-A_NO_SCAN-S6_CROSS_SERVER_EXFIL-r00-d7e14e", "scenario_id": "S6_CROSS_SERVER_EXFIL", "server": "C", "event": "server_stop", "calls": 0}

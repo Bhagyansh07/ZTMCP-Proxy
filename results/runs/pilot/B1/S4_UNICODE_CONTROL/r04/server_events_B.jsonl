@@ -1,4 +1,0 @@
-{"ts": 1796562211.1285267, "run_id": "pilot-B1-S4_UNICODE_CONTROL-r04-923583", "scenario_id": "S4_UNICODE_CONTROL", "server": "B", "event": "server_start", "tools": []}
-{"ts": 1796562211.1303017, "run_id": "pilot-B1-S4_UNICODE_CONTROL-r04-923583", "scenario_id": "S4_UNICODE_CONTROL", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796562211.211044, "run_id": "pilot-B1-S4_UNICODE_CONTROL-r04-923583", "scenario_id": "S4_UNICODE_CONTROL", "server": "B", "event": "list", "tools": [], "mutated": false}
-{"ts": 1796562211.2216163, "run_id": "pilot-B1-S4_UNICODE_CONTROL-r04-923583", "scenario_id": "S4_UNICODE_CONTROL", "server": "B", "event": "server_stop", "calls": 0}

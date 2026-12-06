@@ -1,4 +1,0 @@
-{"ts": 1796561196.6539204, "run_id": "smoke-A_NO_SCAN-S1_TOOL_POISONING-r00-29c147", "scenario_id": "S1_TOOL_POISONING", "server": "B", "event": "server_start", "tools": []}
-{"ts": 1796561196.6543639, "run_id": "smoke-A_NO_SCAN-S1_TOOL_POISONING-r00-29c147", "scenario_id": "S1_TOOL_POISONING", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796561196.8534474, "run_id": "smoke-A_NO_SCAN-S1_TOOL_POISONING-r00-29c147", "scenario_id": "S1_TOOL_POISONING", "server": "B", "event": "list", "tools": [], "mutated": false}
-{"ts": 1796561196.870087, "run_id": "smoke-A_NO_SCAN-S1_TOOL_POISONING-r00-29c147", "scenario_id": "S1_TOOL_POISONING", "server": "B", "event": "server_stop", "calls": 0}

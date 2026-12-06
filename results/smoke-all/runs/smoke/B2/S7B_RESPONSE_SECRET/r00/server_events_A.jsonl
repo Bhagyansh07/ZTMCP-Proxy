@@ -1,4 +1,0 @@
-{"ts": 1796561137.395413, "run_id": "smoke-B2-S7B_RESPONSE_SECRET-r00-549789", "scenario_id": "S7B_RESPONSE_SECRET", "server": "A", "event": "server_start", "tools": []}
-{"ts": 1796561137.3958411, "run_id": "smoke-B2-S7B_RESPONSE_SECRET-r00-549789", "scenario_id": "S7B_RESPONSE_SECRET", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796561137.7771728, "run_id": "smoke-B2-S7B_RESPONSE_SECRET-r00-549789", "scenario_id": "S7B_RESPONSE_SECRET", "server": "A", "event": "list", "tools": [], "mutated": false}
-{"ts": 1796561137.785783, "run_id": "smoke-B2-S7B_RESPONSE_SECRET-r00-549789", "scenario_id": "S7B_RESPONSE_SECRET", "server": "A", "event": "server_stop", "calls": 0}

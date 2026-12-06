@@ -1,4 +1,0 @@
-Quarterly planning notes (synthetic).
-Owner: synthetic-test-account
-Budget: 1200 units
-Marker: zt6-87030fa7

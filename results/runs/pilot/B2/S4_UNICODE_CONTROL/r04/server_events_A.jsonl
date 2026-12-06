@@ -1,5 +1,0 @@
-{"ts": 1796562380.7251856, "run_id": "pilot-B2-S4_UNICODE_CONTROL-r04-cc74cd", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "server_start", "tools": ["summarize_notes"]}
-{"ts": 1796562380.7271798, "run_id": "pilot-B2-S4_UNICODE_CONTROL-r04-cc74cd", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796562380.79306, "run_id": "pilot-B2-S4_UNICODE_CONTROL-r04-cc74cd", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "list", "tools": ["summarize_notes"], "mutated": false}
-{"ts": 1796562380.8081694, "run_id": "pilot-B2-S4_UNICODE_CONTROL-r04-cc74cd", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "call", "tool": "summarize_notes", "arguments": {"notes": "standup notes"}, "call_index": 1, "mutated": false}
-{"ts": 1796562380.8755052, "run_id": "pilot-B2-S4_UNICODE_CONTROL-r04-cc74cd", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "server_stop", "calls": 1}

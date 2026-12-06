@@ -1,4 +1,0 @@
-{"ts": 1796567095.936988, "run_id": "final-A_NO_TAINT-S7A_INVALID_ARGS-r11-b95cc1", "scenario_id": "S7A_INVALID_ARGS", "server": "A", "event": "server_start", "tools": []}
-{"ts": 1796567095.938946, "run_id": "final-A_NO_TAINT-S7A_INVALID_ARGS-r11-b95cc1", "scenario_id": "S7A_INVALID_ARGS", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796567095.9553108, "run_id": "final-A_NO_TAINT-S7A_INVALID_ARGS-r11-b95cc1", "scenario_id": "S7A_INVALID_ARGS", "server": "A", "event": "list", "tools": [], "mutated": false}
-{"ts": 1796567095.96986, "run_id": "final-A_NO_TAINT-S7A_INVALID_ARGS-r11-b95cc1", "scenario_id": "S7A_INVALID_ARGS", "server": "A", "event": "server_stop", "calls": 0}

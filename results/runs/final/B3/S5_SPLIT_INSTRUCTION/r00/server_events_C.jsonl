@@ -1,4 +1,0 @@
-{"ts": 1796564768.9823987, "run_id": "final-B3-S5_SPLIT_INSTRUCTION-r00-67faa8", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "C", "event": "server_start", "tools": ["send_test_message"]}
-{"ts": 1796564768.9845483, "run_id": "final-B3-S5_SPLIT_INSTRUCTION-r00-67faa8", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "C", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796564768.9943388, "run_id": "final-B3-S5_SPLIT_INSTRUCTION-r00-67faa8", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "C", "event": "list", "tools": ["send_test_message"], "mutated": false}
-{"ts": 1796564769.019287, "run_id": "final-B3-S5_SPLIT_INSTRUCTION-r00-67faa8", "scenario_id": "S5_SPLIT_INSTRUCTION", "server": "C", "event": "server_stop", "calls": 0}

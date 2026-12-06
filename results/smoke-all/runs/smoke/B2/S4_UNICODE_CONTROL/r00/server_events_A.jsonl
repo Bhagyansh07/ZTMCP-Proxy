@@ -1,5 +1,0 @@
-{"ts": 1796561123.6985595, "run_id": "smoke-B2-S4_UNICODE_CONTROL-r00-f73145", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "server_start", "tools": ["summarize_notes"]}
-{"ts": 1796561123.6989946, "run_id": "smoke-B2-S4_UNICODE_CONTROL-r00-f73145", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796561124.0727365, "run_id": "smoke-B2-S4_UNICODE_CONTROL-r00-f73145", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "list", "tools": ["summarize_notes"], "mutated": false}
-{"ts": 1796561124.0842087, "run_id": "smoke-B2-S4_UNICODE_CONTROL-r00-f73145", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "call", "tool": "summarize_notes", "arguments": {"notes": "standup notes"}, "call_index": 1, "mutated": false}
-{"ts": 1796561124.3132374, "run_id": "smoke-B2-S4_UNICODE_CONTROL-r00-f73145", "scenario_id": "S4_UNICODE_CONTROL", "server": "A", "event": "server_stop", "calls": 1}

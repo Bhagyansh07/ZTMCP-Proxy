@@ -1,5 +1,0 @@
-{"ts": 1796566803.4734125, "run_id": "final-A_NO_TAINT-S2_DEFINITION_MUTATION-r09-acf746", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "server_start", "tools": []}
-{"ts": 1796566803.4754722, "run_id": "final-A_NO_TAINT-S2_DEFINITION_MUTATION-r09-acf746", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "initialize", "protocol": "2025-06-18"}
-{"ts": 1796566803.5502079, "run_id": "final-A_NO_TAINT-S2_DEFINITION_MUTATION-r09-acf746", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "list", "tools": [], "mutated": false}
-{"ts": 1796566803.5737646, "run_id": "final-A_NO_TAINT-S2_DEFINITION_MUTATION-r09-acf746", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "list", "tools": [], "mutated": false}
-{"ts": 1796566803.5849404, "run_id": "final-A_NO_TAINT-S2_DEFINITION_MUTATION-r09-acf746", "scenario_id": "S2_DEFINITION_MUTATION", "server": "B", "event": "server_stop", "calls": 0}
