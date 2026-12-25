@@ -20,12 +20,19 @@ _MAX_ARG_BYTES = 64 * 1024
 _PATH_HINTS = {"path", "file", "filename", "filepath", "dir", "directory", "folder", "root"}
 
 
-def _depth(node: Any) -> int:
-    if isinstance(node, dict):
-        return 1 + max((_depth(v) for v in node.values()), default=0)
-    if isinstance(node, list):
-        return 1 + max((_depth(v) for v in node), default=0)
-    return 0
+def _depth(node: Any, level: int = 0) -> int:
+    """Find depth, stopping as soon as the allowed depth is exceeded."""
+    if not isinstance(node, (dict, list)):
+        return level
+    depth = level + 1
+    if depth > _MAX_ARG_DEPTH:
+        return depth
+    children = node.values() if isinstance(node, dict) else node
+    for child in children:
+        depth = max(depth, _depth(child, level + 1))
+        if depth > _MAX_ARG_DEPTH:
+            break
+    return depth
 
 
 def validate_arguments(schema: dict[str, Any] | None, args: Any) -> list[str]:
@@ -33,7 +40,8 @@ def validate_arguments(schema: dict[str, Any] | None, args: Any) -> list[str]:
         return ["arguments must be a JSON object"]
     errors: list[str] = []
     if _depth(args) > _MAX_ARG_DEPTH:
-        errors.append(f"argument nesting depth {_depth(args)} exceeds {_MAX_ARG_DEPTH}")
+        # Do not serialize or run a schema validator over rejected deep input.
+        return [f"argument nesting depth exceeds {_MAX_ARG_DEPTH}"]
     import json
 
     encoded = json.dumps(args, ensure_ascii=False, default=str)
