@@ -135,6 +135,24 @@ python -m pip install ruff==0.17.6
 python -m ruff check .
 ```
 
+## Install the core proxy locally
+
+The core stdio proxy can also be installed from a checkout, without installing
+the experiment and evaluation stack:
+
+```bash
+python -m pip install .
+ztmcp-proxy --help
+ztmcp-proxy --config path/to/run_config.json
+```
+
+The wheel contains the core `ztmcp` package. Supply a run configuration with
+paths to your policy, scanner rules and upstream commands. Synthetic servers,
+experiment runners, paper data and evaluation tools remain checkout-only;
+use the pinned requirements and the reproduction instructions below for those.
+The installed proxy retains the research-artifact limitations documented below.
+No public package registry release is implied by this installation method.
+
 ## Reproducing the paper
 
 ```bash
