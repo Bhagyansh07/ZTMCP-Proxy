@@ -23,6 +23,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
+from typing import Any
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
@@ -120,7 +121,7 @@ def main(argv: list[str] | None = None) -> int:
         row_values = values.get(key, {})
         cell = row.cells[1]
 
-        def substitute(match: re.Match[str]) -> str:
+        def substitute(match: re.Match[str], row_values: dict[str, Any] = row_values) -> str:
             config_id = f"B{match.group(1)}"
             value = row_values.get(config_id)
             if value is None:

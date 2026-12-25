@@ -89,10 +89,31 @@ class ResponseGuard:
         findings: list[GuardFinding] = []
         blocked = False
 
+        def unique_key(base: Any, out: dict[Any, Any], original: dict[Any, Any]) -> Any:
+            """Disambiguate keys that collapse onto the same redaction marker."""
+            if not isinstance(base, str):
+                return base
+            suffix = 2
+            candidate = f"{base}#{suffix}"
+            while candidate in out or candidate in original:
+                suffix += 1
+                candidate = f"{base}#{suffix}"
+            return candidate
+
         def walk(node: Any) -> Any:
             nonlocal blocked
             if isinstance(node, dict):
-                return {k: walk(v) for k, v in node.items()}
+                # Keys are model-visible too: a secret or token used as a field
+                # name must be redacted with the same rules as string values.
+                # Distinct keys can collapse onto the same redaction marker;
+                # disambiguate them so no value is silently overwritten.
+                out: dict[Any, Any] = {}
+                for k, v in node.items():
+                    new_k, new_v = walk(k), walk(v)
+                    if new_k in out:
+                        new_k = unique_key(new_k, out, node)
+                    out[new_k] = new_v
+                return out
             if isinstance(node, list):
                 return [walk(v) for v in node]
             if isinstance(node, str):

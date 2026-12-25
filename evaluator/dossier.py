@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 METRICS = ROOT / "results" / "final" / "metrics.json"
@@ -175,7 +176,7 @@ def main() -> None:
     add("|---|---|---|---|---|---|")
     for c in ["B0", "B1", "B2", "B3"]:
         lat = cfg[c]["latency"]
-        def v(key: str) -> str:
+        def v(key: str, lat: dict[str, Any] = lat) -> str:
             d = lat.get(key) or {}
             return f"{d['p50']:.2f}" if d.get("p50") is not None else "N/A"
         inv = lat["invocation_ms"]
