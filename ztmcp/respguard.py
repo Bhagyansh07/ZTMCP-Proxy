@@ -92,7 +92,9 @@ class ResponseGuard:
         def walk(node: Any) -> Any:
             nonlocal blocked
             if isinstance(node, dict):
-                return {k: walk(v) for k, v in node.items()}
+                # Keys are model-visible too: a secret or token used as a field
+                # name must be redacted with the same rules as string values.
+                return {walk(k): walk(v) for k, v in node.items()}
             if isinstance(node, list):
                 return [walk(v) for v in node]
             if isinstance(node, str):

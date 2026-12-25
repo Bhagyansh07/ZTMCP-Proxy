@@ -19,7 +19,7 @@ import json
 import sys
 from collections import defaultdict
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any
 
 import yaml
 from jsonschema import Draft202012Validator, SchemaError
@@ -294,8 +294,6 @@ def aggregate(trials: list[dict[str, Any]]) -> dict[str, Any]:
     # server tree). Published as a separate warm series; the paper reports the
     # pooled call distribution, with first_call kept identifiable in the logs.
     warm_calls = [v for t in lat_benign for v in t["host_tool_latencies_warm_ms"]]
-    invocation_warm = [sum(t["host_tool_latencies_warm_ms"]) for t in lat_benign
-                       if t["host_tool_latencies_warm_ms"]]
     discovery_trial = [sum(t["discovery_latencies_ms"]) for t in lat_benign
                        if t["discovery_latencies_ms"]]
     proxy_total = [v for t in lat_benign for v in t["proxy_total_ms"]]
@@ -403,7 +401,7 @@ def main(argv: list[str] | None = None) -> int:
     by_scenario = per_scenario(trials)
 
     base = by_config.get("B0", {}).get("latency", {}).get("invocation_ms", {}).get("p50")
-    for cid, metrics in by_config.items():
+    for metrics in by_config.values():
         p50 = metrics["latency"]["invocation_ms"].get("p50")
         metrics["invocation_overhead_ms"] = (
             round(p50 - base, 3) if (p50 is not None and base is not None) else None

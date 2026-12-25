@@ -126,10 +126,13 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Run the unit tests (the integration test additionally requires Docker):
+Run the unit tests (the integration test additionally requires Docker) and the
+correctness lint gate configured in `ruff.toml`:
 
 ```bash
 pytest -q --ignore=tests/test_integration.py
+python -m pip install ruff==0.17.6
+python -m ruff check .
 ```
 
 ## Reproducing the paper

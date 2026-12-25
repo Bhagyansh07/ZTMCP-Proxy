@@ -251,7 +251,7 @@ class Host:
 
     def _index_direct_tools(self) -> None:
         self._name_to_client = {}
-        for label, client in self.clients.items():
+        for client in self.clients.values():
             resp, _ = client.request("tools/list", {}, timeout=10)
             for tool in ((resp.get("result") or {}).get("tools") or []):
                 self._name_to_client.setdefault(str(tool.get("name")), client)
